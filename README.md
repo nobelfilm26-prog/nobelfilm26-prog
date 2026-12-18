@@ -1,16 +1,24 @@
-## Hi there 👋
+# নোবেল এহসান মিরাজ | Nobel Ahsan Miraz
 
-<!--
-**nobelfilm26-prog/nobelfilm26-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**বাংলা ডকুমেন্টারি নির্মাতা, Nobel Films-এর প্রতিষ্ঠাতা ও পরিচালক**  
+**Bengali documentary filmmaker, Founder & Director of Nobel Films**
 
-Here are some ideas to get you started:
+## About | পরিচিতি
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+আমি নোবেল এহসান মিরাজ। Nobel Films-এর মাধ্যমে বাংলা ভাষায় অনুসন্ধানী ডকুমেন্টারি তৈরি করি — ইতিহাস, সমাজ, অপরাধ ও অজানা সত্যের গল্প, প্রমাণ ও নথির ভিত্তিতে।
+
+I am Nobel Ahsan Miraz, founder and director of Nobel Films. I make Bengali investigative documentaries on history, society, crime and untold truths — built on evidence and documents.
+
+🎬 **প্রতিদিন সন্ধ্যা ৭টায় (19:00) নতুন ডকুমেন্টারির Premiere**  
+🎬 **New documentary Premiere every day at 19:00**
+
+## Nobel Films
+
+- ▶️ YouTube: [@NobelFilmsBD](https://www.youtube.com/@NobelFilmsBD)
+- 📘 Facebook: [Nobel Films](https://www.facebook.com/1405898349283130)
+- 📸 Instagram: [@nobelfilms.bd](https://www.instagram.com/nobelfilms.bd/)
+- 🎵 TikTok: [@nobelfilmbd](https://www.tiktok.com/@nobelfilmbd)
+- 𝕏 X: [@NobelAhsan](https://x.com/NobelAhsan)
+- 🧵 Threads: [@nobelahsanbd](https://www.threads.com/@nobelahsanbd)
+- 🌐 Website: https://is.gd/nobelfilm
+- ✉️ Email: info.nobelahsanmiraz@gmail.com
