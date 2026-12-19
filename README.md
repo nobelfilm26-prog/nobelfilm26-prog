@@ -16,7 +16,7 @@ I am Nobel Ahsan Miraz, founder and director of Nobel Films. I make Bengali inve
 
 - ▶️ YouTube: [@NobelFilmsBD](https://www.youtube.com/@NobelFilmsBD)
 - 📘 Facebook: [Nobel Films](https://www.facebook.com/1405898349283130)
-- 📸 Instagram: [@nobelfilms.bd](https://www.instagram.com/nobelfilms.bd/)
+- 📸 Instagram: [@nobelahsanbd](https://www.instagram.com/nobelahsanbd/)
 - 🎵 TikTok: [@nobelfilmbd](https://www.tiktok.com/@nobelfilmbd)
 - 𝕏 X: [@NobelAhsan](https://x.com/NobelAhsan)
 - 🧵 Threads: [@nobelahsanbd](https://www.threads.com/@nobelahsanbd)
